@@ -11,6 +11,7 @@ First-year **MEng Computer Science** student at the **University of Warwick**, i
 ## Tech I use
 
 **Languages:** Python · Java · C · C++ · SQL · Bash · HTML/CSS
+
 **Tools & libraries:** Git · NumPy · Pandas · scikit-learn · SQLAlchemy · Arduino
 
 ## Projects
